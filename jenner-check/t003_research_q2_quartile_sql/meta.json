@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_research_q2_quartile_sql",
+  "source_file": "Source Code/5. Research Question 2.sas",
+  "source_blob_sha": "3118307e9697d1bae2611150531673771c6e9d90",
+  "source_commit": "394f8826c86d9845db48f38f70f60b54ca41b94a",
+  "notes": "Research Question 2: list of movies at/above the upper quartile of rating, gender breakdown of the raters, and a regression of average rating on release year. INFILE paths swapped for inline DATALINES with a 16-row ratings / 6-row users / 7-row movies sample spanning two release years so the closing PROC REG has a non-degenerate predictor. Sample-row delimiter changed from '::' to '~' for the same DLMSTR reason as t001. PROC MEANS quartile stats, the PROC SQL upper-quartile query, PROC GCHART, the year-extraction DATA step and PROC REG are otherwise unmodified from the original."
+}
