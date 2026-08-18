@@ -1,0 +1,45 @@
+                                                  The MEANS Procedure
+
+ Variable         Median   Lower Quartile   Upper Quartile        Std Dev
+ ------------------------------------------------------------------------
+ Rating        4.0000000        4.0000000        5.0000000      0.8563488
+ ------------------------------------------------------------------------
+
+
+  Obs                          name  MovieID  average_rating  Number_of_Users_who_rated
+-----  ----------------------------  -------  --------------  -------------------------
+    1  Toy Story (1995)                    1            4.75                          4
+    2  Heat (1995)                         3             4.5                          2
+    3  Braveheart (1995)                   5             4.5                          2
+    4  GoldenEye (1995)                    6             4.5                          2
+    5  Sense and Sensibility (1996)        7             4.5                          2
+
+                                           Gender breakdown by User Ratings*
+
+
+*Users who had rated the movies that had an average rating of greater than or equal to 4
+                                           Gender breakdown by User Ratings*
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                           Dependent Variable: average_rating                                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1         0.00312      0.00312      0.20    0.6850
+Error                   3         0.04688      0.01562                    
+Corrected Total         4         0.05000                                 
+
+Root MSE           0.12500    R-Square            0.0625
+Dependent Mean       4.55000    Adj R-Sq           -0.2500
+Coeff Var          2.74725
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  129.25000       278.83768      0.46    0.6745
+Year              1   -0.06250         0.13975     -0.45    0.6850
+
+
+*Users who had rated the movies that had an average rating of greater than or equal to 4

@@ -1,0 +1,14 @@
+
+  Obs  UserID  MovieID  Rating  TimeStamp                            name                         Genre         g1          g2        g3  g4  g5  Year  ZipCode  Gender  Age  Occupation
+-----  ------  -------  ------  ---------  ------------------------------  ----------------------------  ---------  ----------  --------  --  --  ----  -------  ------  ---  ----------
+    1       1        1       5  978300760  Toy Story (1995)                Animation|Children's|Comedy   Animation  Children's  Comedy            1995  48067    F         1          10
+    2       1        4       4  978300761  Heat (1995)                     Action|Crime|Thriller         Action     Crime       Thriller          1995  48067    F         1          10
+    3       2        2       3  978298413  Jumanji (1995)                  Adventure|Children's|Fantasy  Adventure  Children's  Fantasy           1995  70072    M        56          16
+    4       2       10       4  978298500  Braveheart (1995)               Action|Drama|War              Action     Drama       War               1995  70072    M        56          16
+    5       3        3       2  978294282  Grumpier Old Men (1995)         Comedy|Romance                Comedy     Romance                       1995  55117    M        25          15
+    6       3        6       5  978294300  GoldenEye (1995)                Action|Adventure|Thriller     Action     Adventure   Thriller          1995  55117    M        25          15
+    7       4        7       4  978294300  American President, The (1995)  Comedy|Drama|Romance          Comedy     Drama       Romance           1995  02460    M        45           7
+    8       4        9       3  978294312  Sense and Sensibility (1995)    Drama|Romance                 Drama      Romance                       1995  02460    M        45           7
+    9       5        5       5  978824268  Sabrina (1995)                  Comedy|Romance                Comedy     Romance                       1995  55455    M        25          20
+   10       5        8       4  978824291  Casino (1995)                   Drama|Thriller                Drama      Thriller                      1995  55455    M        25          20
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_research_q1_anova_freq_corr",
+  "source_file": "Source Code/4. Research Question 1.sas",
+  "source_blob_sha": "9ffc5b006a52b1ab7d1eb21bbe710bfd4f6120e9",
+  "source_commit": "394f8826c86d9845db48f38f70f60b54ca41b94a",
+  "notes": "Research Question 1: correlation between movie ratings and age groups. Keeps the load -> genre-split -> merge -> PROC GLM ANOVA -> PROC FREQ -> PROC CORR portion, which is self-contained. Dropped the remainder of the original file (a second ANOVA against a main.comb dataset and a genre-by-age-group breakdown against main.ag1..main.ag56), which depends on WORK/LIBNAME state built up by a different script in the same SAS Studio session and isn't reproducible standalone. INFILE paths swapped for inline DATALINES; sample-row delimiter changed from '::' to '~' for the same DLMSTR reason as t001. Also dropped the MEANS statement's 'plots=none' fragment -- Jenner's PROC GLM MEANS statement does not yet accept a PLOTS= option (separate regression test filed upstream); the statement's substantive options, hovtest=levene and welch, are unchanged."
+}

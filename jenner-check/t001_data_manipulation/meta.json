@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_manipulation",
+  "source_file": "Source Code/3. DataManipulation.sas",
+  "source_blob_sha": "10df1b3e1ee6b01e1ae938cfbae01337a964d92f",
+  "source_commit": "394f8826c86d9845db48f38f70f60b54ca41b94a",
+  "notes": "Loads movies/ratings/users (MovieLens-1M), splits Genre into g1-g5, extracts release Year from the title, sorts and three-way merges into MovieCombined. INFILE paths swapped for inline DATALINES with a 10-row movies / 10-row ratings / 5-row users sample in the same field layout. Sample-row delimiter changed from the original '::' to a single-character '~' because Jenner does not yet honor the multi-character DLMSTR list-input delimiter the original script uses (filed upstream as a regression test); no other logic was changed."
+}
